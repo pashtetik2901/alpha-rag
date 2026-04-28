@@ -1,0 +1,12 @@
+.venv/
+model/main_model
+model/second_model
+model/rosberta
+model/user-bge-m3-full-ru
+model/frida
+model/cross-encoder-russian-msmarco
+store/frida_model
+store/first_model
+store/rosberta_model
+store/full_rus
+notebook.ipynb
